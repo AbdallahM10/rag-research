@@ -1,0 +1,86 @@
+# Local Python environments, compiled files and tool caches
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+
+# Local evidence, source bundles, submission ZIPs and working notes.
+# artifacts/README.md is shared; each generated child directory is local only.
+/artifacts/downloads/
+/artifacts/source_bundles/
+/artifacts/source_snapshots/
+/artifacts/legacy_exports/
+/artifacts/submission/
+/artifacts/working_notes/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+/PROJECT_ANCHOR.md
+/.local/
+
+# Downloaded corpora, annotations and neural indexes are restored separately.
+/cascaded-blended-rag/data/raw/**
+!/cascaded-blended-rag/data/raw/README.md
+/cascaded-blended-rag/data/processed*/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.pkl
+*.pickle
+
+# Large per-query evidence stays on disk. Compact reports and checksums are shared.
+/cascaded-blended-rag/results/**/retrieval_first_pass.jsonl
+/cascaded-blended-rag/results/**/additional_repetitions.jsonl
+/cascaded-blended-rag/results/*_cache.json
+/cascaded-blended-rag/results/squad_top5_for_colab.json
+/cascaded-blended-rag/results/nfcorpus_train_coverage_features.jsonl
+/cascaded-blended-rag/results/nfcorpus_retention_train_predictions.jsonl
+/cascaded-blended-rag/results/router_training_scifact.jsonl
+
+# Historical scripts can restore these compatibility inputs locally.
+/*_outputs.zip
+/nfcorpus_corpus_for_features.jsonl
+/router_training_scifact.jsonl
+
+# Downloaded third-party papers and generated bibliography caches
+/Similar-Papers/downloaded_papers/
+/Similar-Papers/local/
+
+# Credentials, local editor settings and operating-system files
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.log
+*.tmp

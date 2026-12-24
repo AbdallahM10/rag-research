@@ -1,0 +1,187 @@
+{
+  "release_date": "2026-10-21",
+  "scope": "Completed conditional retrieval engineering study. Additional full NQ, HotpotQA, CoQA and answer-generation evaluations are deferred.",
+  "new_retrieval_training_or_timing_runs_for_materials": 0,
+  "main_evaluations": {
+    "trec_covid": "all 50 queries, 171332 documents, 3 indexed passes",
+    "squad_indexed": "fixed 256 questions of 10570, 20958 documents, 3 passes",
+    "squad_original": "all 10570 questions, 1 complete timing pass"
+  },
+  "frozen_assets_sha256": {
+    "nfcorpus_frozen_retention_routers.json": "3efd7382cd91cfc43bd7ae5d4eaf27571ae92657dec97e3eaf85fbb36131a5d1",
+    "indexed_cascade_protocol.json": "b1f9f79192a9600492e2446130d29eac4925733db6ed2b236825344efb385e0f",
+    "paper_datasets_protocol.json": "4b5d1c19db54b715fd636068e14222267d2515b0b3b40e32e0aea278da225c5f"
+  },
+  "files": [
+    {
+      "path": "docs/design/tokens.css",
+      "bytes": 1224,
+      "sha256": "e46a1a84c4b5e62c50fb0f1f7020cd86fc928005ec22180473e0a8eef67e2dc6"
+    },
+    {
+      "path": "docs/FINAL_MANUSCRIPT.md",
+      "bytes": 26964,
+      "sha256": "ced2ba9329cdf79b44d828077cc582520cb11033d060b7c6d78d81b9dae4415f"
+    },
+    {
+      "path": "docs/review/PAPER_RELEASE_REVIEW.md",
+      "bytes": 6000,
+      "sha256": "cdcede16865aa67f79450db5eb052ac6f2fbf615c495589debcf0c1b311b5424"
+    },
+    {
+      "path": "final_results/assets/fonts/IBMPlexSans-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "final_results/assets/fonts/IBMPlexSans-Regular.ttf",
+      "bytes": 200500,
+      "sha256": "975dcda37d80f038dcd143c22e33ca2d97a0cc5a929aace1c749153b0fe1afa5"
+    },
+    {
+      "path": "final_results/assets/fonts/IBMPlexSans-SemiBold.ttf",
+      "bytes": 202632,
+      "sha256": "a20caf8286023a6a7a85e40b1d2a4ae9fc3e3b1f9eda8f4c542dd4986af67bb1"
+    },
+    {
+      "path": "final_results/assets/fonts/Newsreader-400.ttf",
+      "bytes": 118616,
+      "sha256": "012f84c3ff34204dac975188ce2b24785d2b5f60b4777ca558179ab73ac989f5"
+    },
+    {
+      "path": "final_results/assets/fonts/Newsreader-600.ttf",
+      "bytes": 118872,
+      "sha256": "27e11bbfc3493994d0ec3c6a34a2dadd3017c9c15906a2b2e6a226d7c1ecd40a"
+    },
+    {
+      "path": "final_results/assets/fonts/Newsreader-OFL.txt",
+      "bytes": 4394,
+      "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+    },
+    {
+      "path": "final_results/assets/fonts/Newsreader-Variable.ttf",
+      "bytes": 451664,
+      "sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1"
+    },
+    {
+      "path": "final_results/assets/fonts/README.md",
+      "bytes": 667,
+      "sha256": "7f53f0a25f9ff69210001b8e1ab75157892816b6eb2e58f19c067fcd9b3aa6c3"
+    },
+    {
+      "path": "final_results/assets/pipeline.png",
+      "bytes": 60652,
+      "sha256": "058c64b4212b69a4129e00920aaae71eccfa69edba0fc40527081388348dec5b"
+    },
+    {
+      "path": "final_results/assets/pipeline.svg",
+      "bytes": 34816,
+      "sha256": "db5a5e34fcf3d6e4c844536762a23e6783a7c8a03acb30f8474af9dce6bd7cc7"
+    },
+    {
+      "path": "final_results/assets/results.json",
+      "bytes": 26267,
+      "sha256": "1609897d9757734a4f71f7c47df470dddbb96795c863a38a49db182efefa17e1"
+    },
+    {
+      "path": "final_results/assets/speedup_squad.png",
+      "bytes": 120891,
+      "sha256": "9c2985d775aa9a8a20b89d3c186461394f6c70c6a7c10abe1ebc643c1c3e9118"
+    },
+    {
+      "path": "final_results/assets/speedup_squad.svg",
+      "bytes": 84589,
+      "sha256": "03e7b395a78005ec21acedaa31e9547391872702a9d262165cb664e7af74cf54"
+    },
+    {
+      "path": "final_results/assets/speedup_trec-covid.png",
+      "bytes": 124140,
+      "sha256": "e4a33357e4ffee007174bdf551cb016938f0eefaafe6b5d496401177ea75d7ab"
+    },
+    {
+      "path": "final_results/assets/speedup_trec-covid.svg",
+      "bytes": 85214,
+      "sha256": "98eef055238e5afe457711b79d0f0a27f36ba9cd55780eddd1b36e1cf9ea7b1d"
+    },
+    {
+      "path": "final_results/conditional_retrieval_paper.pdf",
+      "bytes": 696044,
+      "sha256": "0b2ed841e8edb9bbbdfb602bf7d3f79401ce0eb72d78e1afbf6a11e2d3b454b7"
+    },
+    {
+      "path": "final_results/presentation_notes.md",
+      "bytes": 15049,
+      "sha256": "07ab1a306fde4d058a8f1840a03dfa8ca46cf8d698049f266a67aeaf3dac2c7f"
+    },
+    {
+      "path": "final_results/README.md",
+      "bytes": 8179,
+      "sha256": "049bc51d65af31cf663dbed4ca8f4aac9b1ffa6d42de3297f908fcde082c9a7f"
+    },
+    {
+      "path": "final_results/research_presentation.pdf",
+      "bytes": 3600631,
+      "sha256": "d5c03147491c73f98608ad565b4f23b6136beb086646168c0cd8aab6a007881f"
+    },
+    {
+      "path": "final_results/research_presentation.pptx",
+      "bytes": 98110,
+      "sha256": "d6659f76bf3014bb417b2770eb535053790f8c7941f071ac394117229f84d52b"
+    },
+    {
+      "path": "final_results/research_showcase.html",
+      "bytes": 1169986,
+      "sha256": "8d15206ad675be17e21d47fe2b860c9a95262c4032bbd0787835107e3fe52161"
+    },
+    {
+      "path": "final_results/research_showcase.pdf",
+      "bytes": 261080,
+      "sha256": "a40380ddd8503c629e297d637639ab20dd3758e584c6197556a4f39980503985"
+    },
+    {
+      "path": "final_results/research_showcase_4page.pdf",
+      "bytes": 107664,
+      "sha256": "519beaa85277c52f87298ac38e165fd280da4032819448f625e982a3d8be89a1"
+    },
+    {
+      "path": "final_results/showcase_speaking_script.md",
+      "bytes": 7678,
+      "sha256": "ea7509fc4de2ef64c89b99f6f64299aaba4ca71bfb1d78982337a8174f9b4b12"
+    },
+    {
+      "path": "tools/build_four_page_showcase.py",
+      "bytes": 15376,
+      "sha256": "03b7935d46694ef67dd88aed3208e7e5b13a29c92e5717567bfa0fe73b4d0563"
+    },
+    {
+      "path": "tools/build_publication_figures.py",
+      "bytes": 4839,
+      "sha256": "1ddc2d344ac66dd7510c18c35151a8be0e44d300cbb201b9935910b65b633321"
+    },
+    {
+      "path": "tools/build_research_materials.py",
+      "bytes": 14024,
+      "sha256": "e3dd8d451576b15e78ca5dfd0b1a9d886445496113be3d881df586746c62dd50"
+    },
+    {
+      "path": "tools/build_research_presentation.mjs",
+      "bytes": 31521,
+      "sha256": "0159c11b828f2df80ecef9535ba7dd3ec9783ba71a47dbf6fe51a61759b8d652"
+    },
+    {
+      "path": "tools/export_presentation_pdf.py",
+      "bytes": 781,
+      "sha256": "ef652b70e438c5d5b2e65b275d881f8ad5222bd8aebfb3643fefdc314947664e"
+    },
+    {
+      "path": "tools/render_showcase.mjs",
+      "bytes": 4464,
+      "sha256": "fb298e543b17b61f73411e8d288f029ad72f64c4bffd88b73b1474d23b3298ff"
+    },
+    {
+      "path": "tools/showcase.template.html",
+      "bytes": 35025,
+      "sha256": "ea64750eabeaaaa303822f04f90df2395c5bdc77729432cc977e395035c16683"
+    }
+  ]
+}
